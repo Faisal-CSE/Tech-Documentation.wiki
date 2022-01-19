@@ -44,8 +44,8 @@ In a nutshell, for large scale applications with a lot of I/O operations and dif
 With more power, comes more responsibility! So if we decided to implement this model, we have to take care of different issues like race condition, deadlocks, shared resources, and callbacks events.
 
 # Conclusion
-1. Synchronous: you cook the eggs, then you cook the toast.
-2. Asynchronous, single threaded: you start the eggs cooking and set a timer. You start the toast cooking, and set a timer. While they are both cooking, you clean the kitchen. When the timers go off you take the eggs off the heat and the toast out of the toaster and serve them.
-3. Asynchronous, multi-threaded: you hire two more cooks, one to cook eggs and one to cook toast. Now you have the problem of coordinating the cooks so that they do not conflict with each other in the kitchen when sharing resources. And you have to pay them.
+1. Synchronous: You cook the eggs, then you cook the toast.
+2. Asynchronous, single threaded: You start the eggs cooking and set a timer. You start the toast cooking, and set a timer. While they are both cooking, you clean the kitchen. When the timers go off you take the eggs off the heat and the toast out of the toaster and serve them.
+3. Asynchronous, multi-threaded: You hire two more cooks, one to cook eggs and one to cook toast. Now you have the problem of coordinating the cooks so that they do not conflict with each other in the kitchen when sharing resources. And you have to pay them.
 
 We see the definitions of asynchronous programming and multi-threaded programming, and then we saw the difference between them. Keep in mind that all terms and concepts in this article are technology agnostic.
