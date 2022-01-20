@@ -30,7 +30,8 @@
 **cd** to go straight to the home folder\
 **cd-** (with a hyphen) to move to your previous directory\
 **pwd** Use the pwd command to find out the path of the current working directory (folder) you’re in.\
-**chmod** is another Linux command, used to change the read, write, and execute permissions of files and directories\
+**chmod** is another Linux command, used to change the read, write, and execute permissions 
+          of files and directories\
 ```
 
 ## Specifies name of the printer
