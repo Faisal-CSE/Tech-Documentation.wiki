@@ -4,9 +4,9 @@ Microservices architecture is an approach in which a single application is compo
 # What are microservices?
 Microservices (or microservices architecture) are a cloud native architectural approach in which a single application is composed of many loosely coupled and independently deployable smaller components, or services. These services typically
 ```go
-- have their own technology stack, inclusive of the database and data management model;_
-- communicate with one another over a combination of REST APIs, event streaming, and message brokers; and_
-- are organized by business capability, with the line separating services often referred to as a bounded context._
+- have their own technology stack, inclusive of the database and data management model
+- communicate with one another over a combination of REST APIs, event streaming, and message brokers and
+- are organized by business capability, with the line separating services often referred to as a bounded context.
 ```
 While much of the discussion about microservices has revolved around architectural definitions and characteristics, their value can be more commonly understood through fairly simple business and organizational benefits:
 ```go
