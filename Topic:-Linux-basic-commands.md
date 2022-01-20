@@ -14,7 +14,8 @@
 **man**	Gives help information on a command\
 **history**	Gives a list of all past basic Linux commands list typed in the current terminal session\
 **clear**	Clears the terminal\
-**mkdir directoryname**	Creates a new directory in the present working directory or a at the specified path\
+**mkdir directoryname**	Creates a new directory in the present working directory or a at the 
+                        specified path\
 **rmdir**	Deletes a directory\
 **mv**	Renames a directory\
 **pr -x**	Divides the file into x columns\
