@@ -48,3 +48,4 @@ ssh stands for “Secure Shell”. It is a protocol used to securely connect to 
 $ ssh user_name@host(IP/Domain_name)
 $ ssh tecmint@192.168.56.10
 ```
+
